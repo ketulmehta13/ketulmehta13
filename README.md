@@ -79,40 +79,6 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 ---
 
-### 🚀 Featured Projects
-
-<details>
-<summary><b>💰 Expense Tracker — Full-Stack Financial Dashboard</b></summary>
-<br/>
-
-Engineered an end-to-end expense tracking platform with secure JWT authentication and real-time analytics.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | Django REST Framework, React (Vite), Tailwind CSS, PostgreSQL |
-| **Auth** | JWT via `djangorestframework-simplejwt` with automatic token refresh (Axios interceptor) |
-| **Analytics** | Chart.js dashboard — monthly income/expense trends (bar) + category-wise spend (pie) |
-| **Deployment** | Frontend → Vercel · Backend → Render · Production DB → PostgreSQL |
-| **Security** | `django-cors-headers` + environment-based secrets for safe cross-origin requests |
-
-</details>
-
-<details>
-<summary><b>🏢 PRAdvisor — Insurance Management Platform</b></summary>
-<br/>
-
-Built a full-stack insurance management platform enabling agents to manage sub-agents, clients, policies, and inquiries.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | React.js, Django, SQLite |
-| **Data Layer** | Relational models with CRUD-driven REST endpoints |
-| **Access Control** | Secure, role-based dashboards for multi-role data access |
-| **Scope** | Policy creation, client management, claims tracking, inquiry handling |
-
-</details>
-
----
 
 ### 💼 Experience
 
@@ -127,12 +93,7 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 ---
 
-### 📜 Certifications
 
-- **Postman API Fundamentals Student Expert** — Postman
-- **Introduction to HTML, CSS & JavaScript** — IBM
-
----
 
 ### 📊 GitHub Analytics
 
