@@ -109,9 +109,6 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 ---
 
 
-<div align="center">
+### ✍️ Dev Quote
 
-**"Hard work puts you where patience pays off." 🚀**
-
-
-</div>
+<img src="quote.svg" width="80%" />
