@@ -85,7 +85,8 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 <div align="center">
 
-<img src="metrics-contributions.svg" width="45%" />
+[![Chart.js](https://img.shields.io/badge/Chart.js-PR%20%2312632-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://github.com/chartjs/Chart.js/pull/12632)
+[![kana-dojo](https://img.shields.io/badge/kana--dojo-Merged%20%2335280-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lingdojo/kana-dojo/pull/35280)
 
 </div>
 
