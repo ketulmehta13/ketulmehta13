@@ -36,3 +36,15 @@ jobs:
           plugin_languages_details: percentage, bytes-size
           plugin_languages_limit: 6
           config_timezone: Asia/Kolkata
+
+      - name: Contributions card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics-contributions.svg
+          base: ""
+          plugin_notable: yes
+          plugin_notable_from: all
+          plugin_notable_repositories: yes
+          plugin_notable_types: commit
+          config_timezone: Asia/Kolkata
