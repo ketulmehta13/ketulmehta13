@@ -138,10 +138,10 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ketulmehta13&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=A78BFA&icon_color=A78BFA" width="49%" />
+<img src="metrics-stats.svg" width="49%" />
 <img src="https://streak-stats.demolab.com/?user=ketulmehta13&theme=tokyonight&hide_border=true&ring=A78BFA&fire=A78BFA" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ketulmehta13&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&title_color=A78BFA" width="49%" />
+<img src="metrics-langs.svg" width="49%" />
 
 </div>
 
@@ -149,7 +149,7 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ketulmehta13&theme=algolia&no-frame=true&margin-w=10&row=1&column=6" />
+<!--<img src="https://github-profile-trophy.vercel.app/?username=ketulmehta13&theme=algolia&no-frame=true&margin-w=10&row=1&column=6" /> -->
 
 </div>
 
@@ -157,7 +157,7 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ketulmehta13&bg_color=1a1b27&color=A78BFA&line=A78BFA&point=ffffff&area=true&hide_border=true" width="100%" />
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ketulmehta13&bg_color=1a1b27&color=A78BFA&line=A78BFA&point=ffffff&area=true&hide_border=true" width="100%" />  -->
 
 </div>
 
