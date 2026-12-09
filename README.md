@@ -138,12 +138,8 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 <div align="center">
 
-<!-- <img src="metrics-stats.svg" width="49%" valign="middle" /> -->
 <img src="https://streak-stats.demolab.com/?user=ketulmehta13&theme=tokyonight&hide_border=true&ring=A78BFA&fire=A78BFA&mode=weekly" width="49%" valign="middle" />
-
-<br/><br/>
-
-<img src="metrics-langs.svg" width="70%" />
+<img src="metrics-langs.svg" width="49%" valign="middle" />
 
 </div>
 
