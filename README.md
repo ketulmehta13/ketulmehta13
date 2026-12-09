@@ -143,6 +143,14 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 </div>
 
+### 🤝 Open Source Contributions
+
+<div align="center">
+
+<img src="metrics-contributions.svg" width="45%" />
+
+</div>
+
 
 
 
