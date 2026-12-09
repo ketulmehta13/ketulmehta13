@@ -81,7 +81,7 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 </div>
 
-### 🤝 Github Contributions
+### 🤝 Top Repo Contributions
 
 <div align="center">
 
