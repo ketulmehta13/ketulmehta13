@@ -68,30 +68,7 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 ---
 
-### 🤖 AI / ML Expertise
 
-| Domain | Proficiency | Details |
-|---|---|---|
-| Data Analysis | ⭐⭐⭐⭐ | Pandas, NumPy, Matplotlib for data wrangling & visualization |
-| Classical ML | ⭐⭐⭐ | Scikit-learn — model building & evaluation fundamentals |
-| Computer Vision | ⭐⭐⭐ | OpenCV — image processing pipelines |
-| NLP | ⭐⭐⭐ | NLTK / spaCy — text processing & language pipelines |
-
----
-
-
-### 💼 Experience
-
-**Frontend Developer Intern** · Summer Atlantic Capital
-`Dec 2025 – June 2026`
-
-- Architected the frontend for **SAC Nexus** — a full-stack platform connecting distinct customer and investor portals to a 6-model AI backend, using Next.js and Tailwind CSS for a consistent, role-based experience
-- Built and maintained responsive, performance-optimized interfaces, improving page load behavior and usability across customer- and investor-facing workflows
-- Owned frontend deployment workflows on Render end-to-end, coordinating releases with backend and design to ship production updates with minimal regression
-
-`Next.js` `Tailwind CSS` `Render` `Role-Based UI`
-
----
 
 
 
@@ -131,20 +108,6 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 ---
 
-### 🎯 Current Focus
-
-```yaml
-learning:
-  - "Advanced NLP & applied ML fundamentals"
-building:
-  - "AI-integrated full-stack products"
-exploring:
-  - "Scalable REST API design patterns"
-open_to:
-  - "Full-Stack / Frontend roles, AI/ML product engineering, OSS collaboration"
-```
-
----
 
 <div align="center">
 
