@@ -145,13 +145,8 @@ Built a full-stack insurance management platform enabling agents to manage sub-a
 
 </div>
 
-### 🏆 Trophies
 
-<div align="center">
 
-<!--<img src="https://github-profile-trophy.vercel.app/?username=ketulmehta13&theme=algolia&no-frame=true&margin-w=10&row=1&column=6" /> -->
-
-</div>
 
 ### 📈 Contribution Activity
 
