@@ -20,7 +20,6 @@ jobs:
           filename: metrics-stats.svg
           base: header, activity, community, repositories
           config_timezone: Asia/Kolkata
-          config_display: large
 
       - name: Top languages card
         uses: lowlighter/metrics@latest
