@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230">
+  <style>
+    .title { font: 700 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .head { font: 800 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .repo { font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #b8b8b8; }
+    .pr { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8a8a8a; }
+    .init { font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .pill { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+  <rect x="1" y="1" width="558" height="228" rx="6" fill="#151515" stroke="#e4e2e2" stroke-width="2"/>
+
+  <text x="28" y="44" class="title">Ketul Mehta's Open Source Contributions</text>
+
+  <!-- Header row -->
+  <g transform="translate(28,66)">
+    <circle cx="14" cy="14" r="13" fill="none" stroke="#79ff97" stroke-width="2"/>
+    <path transform="translate(5,5) scale(0.75)" fill="#79ff97" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.800 1.300 3.500 1 0-.8.4-1.300.7-1.600-2.700-.3-5.500-1.300-5.500-6 0-1.200.5-2.300 1.300-3.100-.2-.4-.6-1.600 0-3.200 0 0 1-.3 3.400 1.200a11.500 11.500 0 0 1 6 0c2.300-1.500 3.300-1.200 3.300-1.200.6 1.600.2 2.800.1 3.200.8.8 1.300 1.900 1.300 3.200 0 4.600-2.800 5.600-5.500 5.900.5.4.9 1 .9 2.200v3.300c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/>
+    <text x="36" y="20" class="head">Repository</text>
+    <text x="412" y="20" class="head">Status</text>
+  </g>
+
+  <!-- Chart.js -->
+  <g transform="translate(28,112)">
+    <circle cx="14" cy="14" r="14" fill="#ff6384"/>
+    <text x="14" y="19" text-anchor="middle" class="init">C</text>
+    <text x="36" y="15" class="repo">Chart.js</text>
+    <text x="36" y="31" class="pr">chartjs/Chart.js · PR #12632</text>
+    <rect x="404" y="2" width="86" height="26" rx="13" fill="none" stroke="#f8d847" stroke-width="2"/>
+    <text x="447" y="20" text-anchor="middle" class="pill" fill="#f8d847">Open</text>
+  </g>
+
+  <!-- kana-dojo -->
+  <g transform="translate(28,166)">
+    <circle cx="14" cy="14" r="14" fill="#7c3aed"/>
+    <text x="14" y="19" text-anchor="middle" class="init">K</text>
+    <text x="36" y="15" class="repo">kana-dojo</text>
+    <text x="36" y="31" class="pr">lingdojo/kana-dojo · PR #35280</text>
+    <rect x="404" y="2" width="86" height="26" rx="13" fill="none" stroke="#a78bfa" stroke-width="2"/>
+    <text x="447" y="20" text-anchor="middle" class="pill" fill="#a78bfa">Merged</text>
+  </g>
+</svg>
