@@ -76,7 +76,7 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=ketulmehta13&theme=tokyonight&hide_border=true&ring=A78BFA&fire=A78BFA&mode=weekly" width="49%" valign="middle" />
+<img src="https://streak-stats.demolab.com/?user=ketulmehta13&theme=tokyonight&hide_border=true&ring=A78BFA&fire=A78BFA" width="49%" valign="middle" />
 <img src="metrics-langs.svg" width="49%" valign="middle" />
 
 </div>
