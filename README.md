@@ -103,7 +103,7 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
     </td>
   </tr>
   <tr>
-    <td width="200"><h3>Cloud, DevOps &amp; Tooling</h3></td>
+    <td width="200"><h3>Tools</h3></td>
     <td>
       <img src="https://skillicons.dev/icons?i=git" width="34" align="center" />&nbsp;<b>Git</b>&nbsp;&nbsp;&nbsp;
       <img src="https://skillicons.dev/icons?i=github" width="34" align="center" />&nbsp;<b>GitHub</b>&nbsp;&nbsp;&nbsp;
