@@ -37,36 +37,89 @@ currently:
 open_to:
   - "Full-Stack / Frontend Engineering roles"
   - "AI/ML-integrated product engineering"
-  - "Open-source collaboration"
+  
 ```
 
 I'm a full-stack developer with production experience shipping **React/Next.js** and **Django** applications integrated with AI-powered backends. I'm comfortable owning a feature end-to-end — from data modeling and REST API design through deployment — and I pick up new tools fast to ship clean, reliable products.
 
----
 
 ### 🛠 Tech Stack
 
-<div align="center">
+<table>
+  <tr>
+    <td width="200"><h3>Languages</h3></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=js" width="34" align="center" />&nbsp;<b>JavaScript</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=ts" width="34" align="center" />&nbsp;<b>TypeScript</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=py" width="34" align="center" />&nbsp;<b>Python</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=java" width="34" align="center" />&nbsp;<b>Java</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=html" width="34" align="center" />&nbsp;<b>HTML5</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=css" width="34" align="center" />&nbsp;<b>CSS3</b>&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><h3>Frontend</h3></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react" width="34" align="center" />&nbsp;<b>React</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=nextjs" width="34" align="center" />&nbsp;<b>Next.js</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=tailwind" width="34" align="center" />&nbsp;<b>Tailwind CSS</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=bootstrap" width="34" align="center" />&nbsp;<b>Bootstrap</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/shadcnui/white" width="34" align="center" />&nbsp;<b>shadcn/ui</b>&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><h3>Backend &amp; Databases</h3></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs" width="34" align="center" />&nbsp;<b>Node.js</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=express" width="34" align="center" />&nbsp;<b>Express.js</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=django" width="34" align="center" />&nbsp;<b>Django</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=django" width="34" align="center" />&nbsp;<b>Django REST</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=fastapi" width="34" align="center" />&nbsp;<b>FastAPI</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/jsonwebtokens/white" width="34" align="center" />&nbsp;<b>JWT Auth</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=dotnet" width="34" align="center" />&nbsp;<b>.NET</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=postgres" width="34" align="center" />&nbsp;<b>PostgreSQL</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=mongodb" width="34" align="center" />&nbsp;<b>MongoDB</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=sqlite" width="34" align="center" />&nbsp;<b>SQLite</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=supabase" width="34" align="center" />&nbsp;<b>Supabase</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=firebase" width="34" align="center" />&nbsp;<b>Firebase</b>&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><h3>AI &amp; ML</h3></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/langchain/white" width="34" align="center" />&nbsp;<b>LangChain</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/langgraph/white" width="34" align="center" />&nbsp;<b>LangGraph</b>&nbsp;&nbsp;&nbsp;
+      🧠&nbsp;<b>LLMs</b>&nbsp;&nbsp;&nbsp;
+      📚&nbsp;<b>RAG</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/chatbot" width="34" align="center" />&nbsp;<b>Chatbots</b>&nbsp;&nbsp;&nbsp;
+      🗣️&nbsp;<b>NLP</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=sklearn" width="34" align="center" />&nbsp;<b>scikit-learn</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=tensorflow" width="34" align="center" />&nbsp;<b>TensorFlow</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=opencv" width="34" align="center" />&nbsp;<b>OpenCV</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/pandas/white" width="34" align="center" />&nbsp;<b>Pandas</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/numpy/white" width="34" align="center" />&nbsp;<b>NumPy</b>&nbsp;&nbsp;&nbsp;
+      📈&nbsp;<b>Matplotlib</b>&nbsp;&nbsp;&nbsp;
+      📊&nbsp;<b>Seaborn</b>&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><h3>Cloud, DevOps &amp; Tooling</h3></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git" width="34" align="center" />&nbsp;<b>Git</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=github" width="34" align="center" />&nbsp;<b>GitHub</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=githubactions" width="34" align="center" />&nbsp;<b>GitHub Actions</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=docker" width="34" align="center" />&nbsp;<b>Docker</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=vercel" width="34" align="center" />&nbsp;<b>Vercel</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/render/white" width="34" align="center" />&nbsp;<b>Render</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/coolify" width="34" align="center" />&nbsp;<b>Coolify</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=postman" width="34" align="center" />&nbsp;<b>Postman</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/pytest" width="34" align="center" />&nbsp;<b>pytest</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=vscode" width="34" align="center" />&nbsp;<b>VS Code</b>&nbsp;&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=linux" width="34" align="center" />&nbsp;<b>Linux / OS</b>&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+</table>
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css&theme=dark&perline=6" />
-
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark&perline=6" />
-
-**Backend & Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,postgres,sqlite,firebase&theme=dark&perline=6" />
-
-**Cloud, DevOps & Tooling**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,postman,vscode&theme=dark&perline=6" />
-
-</div>
-
----
 
 
 
@@ -98,7 +151,7 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
 
 <div align="center">
 
-<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ketulmehta13&bg_color=1a1b27&color=A78BFA&line=A78BFA&point=ffffff&area=true&hide_border=true" width="100%" />  -->
+
 
 </div>
 
@@ -108,7 +161,7 @@ I'm a full-stack developer with production experience shipping **React/Next.js**
   <img alt="contribution snake" src="https://raw.githubusercontent.com/ketulmehta13/ketulmehta13/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
----
+
 
 
 ### ✍️ Dev Quote
