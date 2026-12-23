@@ -10,7 +10,7 @@
 ![BTech CSE](https://img.shields.io/badge/BTech-Computer%20Science%20%E2%80%9927-6D28D9?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Ahmedabad,%20India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ketulmehta-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ketul.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ketul-mehta-5108a7310)
 [![Gmail](https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ketulmehta13@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ketulmehta13)
