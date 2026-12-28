@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.33043738933483" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="255.33043738933483" y="0" width="136.4844557462621" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="391.8148931355969" y="0" width="53.80037166866739" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="445.6152648042643" y="0" width="8.857801441736248" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="454.47306624600054" y="0" width="5.149343751560088" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="459.6224099975606" y="0" width="0.37759000243935664" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="253.78358218380282" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="253.78358218380282" y="0" width="138.48981393532154" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="392.27339611912436" y="0" width="53.582031163135326" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="445.85542728225965" y="0" width="8.704536133804103" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="454.5599634160638" y="0" width="5.058919306371173" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="459.61888272243493" y="0" width="0.38111727756504216" height="8" fill="#384d54"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>7.04 MB</div>
-                                <div>55.51%</div>
+                                <div>7.12 MB</div>
+                                <div>55.17%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -50,8 +50,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>1.48 MB</div>
-                                <div>11.7%</div>
+                                <div>1.50 MB</div>
+                                <div>11.65%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>141 kB</div>
-                                <div>1.12%</div>
+                                <div>1.1%</div>
                             </small>
                         </div>
                     </section>
@@ -76,8 +76,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>3.76 MB</div>
-                                <div>29.67%</div>
+                                <div>3.89 MB</div>
+                                <div>30.11%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,7 +89,7 @@
                             </div>
                             <small>
                                 <div>244 kB</div>
-                                <div>1.93%</div>
+                                <div>1.89%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -100,7 +100,7 @@
                                 Dockerfile
                             </div>
                             <small>
-                                <div>10.4 kB</div>
+                                <div>10.6 kB</div>
                                 <div>0.08%</div>
                             </small>
                         </div>
